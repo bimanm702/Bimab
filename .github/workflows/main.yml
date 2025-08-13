@@ -1,0 +1,33 @@
+name: Windows - LiteManager
+
+workflow_dispatch
+
+name: Start Building..
+
+name: Start Building... runs-on: winrows-latest timeout-minutes: 9999
+
+steps:
+
+Share
+
+X
+
+All Bookmarks
+
+A
+
++
+
+https://abouthealth72.blogspot.com/2024/06/health-insurance-plans-how-to-choose h
+
+NEW
+
+Downloading & Installing Essentials
+
+Invoke-WebRequest -Uri "https://gitlab.com/chamod12/Im_win-10_github_rdp/-/raw/main/Downloads.bat" -OutFile "Downloads.bat" cmd/c Downloads.bat
+
+name: Connect to LiteManager run: cmd /c show.bat
+
+-name: Time Counter
+
+run: cmd /c loop.bat
